@@ -1,0 +1,25 @@
+:root{
+  --soft-bg: #f4f6f80b;
+}
+
+body{
+  background: var(--soft-bg);
+}
+
+.card-soft{
+  border-radius: 16px;
+}
+
+hr{
+  opacity: .12;
+}
+
+/* Làm alert nhìn gọn hơn */
+.alert{
+  border-radius: 12px;
+}
+
+/* Nút nhìn “đã tay” hơn một chút */
+.btn{
+  border-radius: 12px;
+}
